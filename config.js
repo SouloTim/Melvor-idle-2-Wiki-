@@ -1,1 +1,0 @@
-window.WIKI_CONFIG = {"issueRepository": "melvor2wiki/melvor2wiki.github.io", "suggestionEndpoint": "https://ijmztvsjdzypvxnlicbf.supabase.co/functions/v1/submit-feedback", "analytics": {"url": "https://ijmztvsjdzypvxnlicbf.supabase.co/rest/v1/rpc/record_wiki_pageview", "publishableKey": "sb_publishable_ylEwnx6_yihM0EFY22dzVQ_zlxbQ5ml"}};
