@@ -1,6 +1,6 @@
 {
-  "modpack_version": "2026.12.25-r6",
-  "built_at": "2026-12-25T17:43:29",
+  "modpack_version": "2026.12.25-r7",
+  "built_at": "2026-12-25T17:51:45",
   "target": "macOS arm64 / Melvor Idle 2 (Early Access)",
   "game_version": "0.11.9",
   "game_dll_sha256": "1eb06f00f8e4b52988fc67c4901ccb019ea84eaa96f0d02ec9412df85185cb3d",
@@ -15,7 +15,7 @@
     "payload/mods/TimQoL/TimQoL.dll": "2713a371e464d079f8f8aa7fd080c638a4960db0e8e3af29cb89024cc466124d",
     "payload/mods/TimQoL/item_catalog.json": "d64615344099ff1cbaaf26e7fecfc142fb0d0ade5d8a874531c00f1fb3fb9119",
     "payload/mods/Multitask/Multitask.dll": "e8d98b10b9b5cc5732805627928321c23e12dea994211c7772c008bfc1254620",
-    "payload/mods/Multitask/multitask.json": "5157045a74128f3a4cf17154e762a1af6a6b91a91eae8e09d65bf86e5f8c9c3b",
+    "payload/mods/Multitask/multitask.json": "2d9f0a116a7a8285905edb59d1cb0d4b43498dda1261a11f2e91ec6c6385b273",
     "payload/data_MelvorModLoader_macos_arm64/Microsoft.CSharp.dll": "7f9146bb53a5172cbf5b6b1c220c0450eddae4d954fbd96d2ff7eab4b4a7b816",
     "payload/data_MelvorModLoader_macos_arm64/System.Web.dll": "0e4b7ec139f4ebfa9d9947f86cd5b417a18001a49d7983078c427588829c758a",
     "payload/data_MelvorModLoader_macos_arm64/System.Diagnostics.Contracts.dll": "ad49ff6b9f78e913243f08614e878f121deb6a44d583e7eb1bef9c58ededad74",

@@ -1,8 +1,6 @@
 # Melvor Idle 2 — macOS arm64 Mod Pack（Tim QoL Suite）
 
-面向 **Melvor Idle 2: A RuneScape Adventure**（Steam appid 3218350，Early Access 正式版，非 Demo）的 macOS Apple Silicon 模组加载器与 Tim QoL 套件。当前版本 **2026.12.25-r6**，已在游戏 `0.11.9-alpha.7`（plist `0.11.9`）实测通过。
-
-> **仓库内容**：本仓库存放安装/使用/适配说明、部署脚本与可移植源码（csproj 路径已改为 `$(HOME)`）。预编译发布包 zip（约 32 MB，含 .NET 10 运行时与 DLL）在本机 `release/` 目录生成，不纳入 Git。
+面向 **Melvor Idle 2: A RuneScape Adventure**（Steam appid 3218350，Early Access 正式版，非 Demo）的 macOS Apple Silicon 模组加载器与 Tim QoL 套件。当前版本 **2026.12.25-r7**，已在游戏 `0.11.9-alpha.7`（plist `0.11.9`）实测通过。
 
 **文档索引**
 - [安装说明](docs/安装说明.md) — 首次部署、Steam 启动、后台守护、卸载
@@ -36,7 +34,7 @@ open "steam://rungameid/3218350"
 
 ```
 GameTheme: font=res://Assets/Fonts/Default/Static/Default_Regular.ttf body=14 fromTree=True
-Compatibility: game DLL matches 2026.12.25-r6
+Compatibility: game DLL matches 2026.12.25-r7
 [TimQoL] F8 bridge linked (Multitask.F8Bridge found).
 [TimQoL] 就绪。 F2 打开面板。
 2 mod(s) loaded
