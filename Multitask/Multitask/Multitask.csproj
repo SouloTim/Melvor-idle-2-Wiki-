@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>Multitask</AssemblyName>
+    <RootNamespace>Multitask</RootNamespace>
+    <Version>0.8.0</Version>
+    <Nullable>enable</Nullable>
+    <DebugType>none</DebugType>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <GameApp>$(HOME)/Library/Application Support/Steam/steamapps/common/Melvor Idle 2/Melvor2.app</GameApp>
+    <GameData>$(GameApp)/Contents/Resources/data_GamesByMalcs.Melvor2_macos_arm64</GameData>
+    <LoaderDir>$(GameApp)/Contents/Resources/data_MelvorModLoader_macos_arm64</LoaderDir>
+    <OutputPath>$(GameApp)/Contents/Resources/mods/Multitask/</OutputPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\CheatMenu\Style.cs" Link="Style.cs" />
+    <Compile Include="..\ActionQueue\Targets.cs" Link="Targets.cs" />
+    <Compile Include="..\Shared\WindowKey.cs" Link="WindowKey.cs" />
+    <Compile Include="..\..\Mods\TimQoL\ItemCatalog.cs" Link="ItemCatalog.cs" />
+    <Reference Include="MelvorModLoader"><HintPath>$(LoaderDir)/MelvorModLoader.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="GodotSharp"><HintPath>$(GameData)/GodotSharp.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="GamesByMalcs.Melvor2"><HintPath>$(GameData)/GamesByMalcs.Melvor2.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+</Project>

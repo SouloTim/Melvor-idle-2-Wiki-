@@ -1,0 +1,37 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>MelvorModLoader</AssemblyName>
+    <RootNamespace>MelvorModLoader</RootNamespace>
+    <Version>0.3.2-macos</Version>
+    <!-- Kept fixed so mods built against an older loader keep loading; Version above is what users see. -->
+    <AssemblyVersion>0.1.0.0</AssemblyVersion>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+    <Product>Melvor Mod Loader (macOS)</Product>
+    <AssemblyTitle>Melvor Mod Loader</AssemblyTitle>
+    <Description>Unofficial mod loader for Melvor Idle 2 (macOS arm64 port). Loads C# mods from the "mods" folder.</Description>
+    <Company>Melvor Mod Loader</Company>
+    <Copyright>Copyright (c) 2026 falorfrozen. macOS port by WorkBuddy.</Copyright>
+    <Nullable>enable</Nullable>
+    <!-- macOS arm64: ship our own .NET runtime so the data folder works by plain copy. -->
+    <RuntimeIdentifier>osx-arm64</RuntimeIdentifier>
+    <SelfContained>true</SelfContained>
+    <!-- Same runtime patch version the game ships with. -->
+    <RuntimeFrameworkVersion>10.0.16</RuntimeFrameworkVersion>
+    <EnableDynamicLoading>true</EnableDynamicLoading>
+    <GenerateRuntimeConfigurationFiles>true</GenerateRuntimeConfigurationFiles>
+    <DebugType>none</DebugType>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+    <GameData>$(HOME)/Library/Application Support/Steam/steamapps/common/Melvor Idle 2/Melvor2.app/Contents/Resources/data_GamesByMalcs.Melvor2_macos_arm64</GameData>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- Compile-time only: at runtime these are loaded from the game's own folder. -->
+    <Reference Include="GodotSharp"><HintPath>$(GameData)/GodotSharp.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="GamesByMalcs.Melvor2"><HintPath>$(GameData)/GamesByMalcs.Melvor2.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <!-- Same runtime switches the game itself uses. -->
+    <RuntimeHostConfigurationOption Include="System.Reflection.Metadata.MetadataUpdater.IsSupported" Value="false" />
+    <RuntimeHostConfigurationOption Include="System.Runtime.Serialization.EnableUnsafeBinaryFormatterSerialization" Value="false" />
+  </ItemGroup>
+</Project>

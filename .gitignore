@@ -1,0 +1,8 @@
+*.dll
+*.zip
+*.log
+*.bak*
+*.orig
+.DS_Store
+release/MelvorModPack/payload/
+backup_*/
